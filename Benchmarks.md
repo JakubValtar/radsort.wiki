@@ -1,6 +1,8 @@
 <a name="benchmarks">Sorting random, uniformly distributed values.</a>
 
-Ran with `pass-skip` optimization **disabled**. If your keys don't use all bytes of their datatype, leaving `pass-skip` enabled will skip bytes which are the same for all the keys, speeding up sorting proportionally.
+Ran with `pass-skip` optimization **disabled**. If your keys don't use all the bytes of their datatype, leaving `pass-skip` enabled will skip bytes which are the same for all the keys, speeding up sorting proportionally.
+
+High times per element when sorting short slices are caused by a constant overhead. The total running time does not change much for short slices, the constant overhead just gets spread between a growing number of elements in the slice.
 
 As with all benchmarks, take these with a grain of salt and run your own to see how `radsort` behaves in your use case.
 
