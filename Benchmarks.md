@@ -1,0 +1,49 @@
+<a name="benchmarks">Sorting random, uniformly distributed values.</a>
+
+As with all benchmarks, take these with a grain of salt and run your own to see how `radsort` behaves in your use case.
+
+*Benchmarked with Criterion on Windows 10, i7-8750H @ 2.2 GHz (disabled Turbo Boost)*
+
+Jump to: [u8/i8](#sorting-u8i8) | [u16/i16](#sorting-u16i16) | [u32/i32](#sorting-u32i32) | [u64/i64](#sorting-u64i64) | [u128/i128](#sorting-u128i128) | [f32](#sorting-f32) | [f64](#sorting-f64)
+
+## Sorting u8/i8
+
+![Sorting random u8/i8](https://i.imgur.com/BgRNkn8.png)
+
+[Back to top](#benchmarks)
+
+## Sorting u16/i16
+
+![Sorting random u16/i16](https://i.imgur.com/cgHZNsf.png)
+
+[Back to top](#benchmarks)
+
+## Sorting u32/i32
+
+![Sorting random u32/i32](https://i.imgur.com/5Jwrhjl.png)
+
+[Back to top](#benchmarks)
+
+## Sorting u64/i64
+
+![Sorting random u64/i64](https://i.imgur.com/5DSDrBG.png)
+
+[Back to top](#benchmarks)
+
+## Sorting u128/i128
+
+![Sorting random u128/i128](https://i.imgur.com/wASciT1.png)
+
+[Back to top](#benchmarks)
+
+## Sorting f32
+
+![Sorting random f32](https://i.imgur.com/kK7MrGG.png)
+
+[Back to top](#benchmarks)
+
+## Sorting f64
+
+![Sorting random f64](https://i.imgur.com/mQ9gmKL.png)
+
+[Back to top](#benchmarks)
