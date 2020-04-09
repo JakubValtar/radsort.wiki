@@ -1,5 +1,7 @@
 <a name="benchmarks">Sorting random, uniformly distributed values.</a>
 
+Ran with `pass-skip` optimization **disabled**. If your keys don't use all bytes of their datatype, leaving `pass-skip` enabled will skip bytes which are the same for all the keys, speeding up sorting proportionally.
+
 As with all benchmarks, take these with a grain of salt and run your own to see how `radsort` behaves in your use case.
 
 *Benchmarked with Criterion on Windows 10, i7-8750H @ 2.2 GHz (disabled Turbo Boost)*
