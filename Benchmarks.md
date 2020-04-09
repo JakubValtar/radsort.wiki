@@ -1,6 +1,4 @@
-# Benchmarks
-
-Sorting random, uniformly distributed values.
+<a name="benchmarks">Sorting random, uniformly distributed values.</a>
 
 As with all benchmarks, take these with a grain of salt and run your own to see how `radsort` behaves in your use case.
 
