@@ -12,42 +12,42 @@ Jump to: [u8/i8](#sorting-u8i8) | [u16/i16](#sorting-u16i16) | [u32/i32](#sortin
 
 ## Sorting u8/i8
 
-![Sorting random u8/i8](https://i.imgur.com/BgRNkn8.png)
+![Sorting random u8/i8](https://i.imgur.com/ZAV3un9.png)
 
 [Back to top](#benchmarks)
 
 ## Sorting u16/i16
 
-![Sorting random u16/i16](https://i.imgur.com/cgHZNsf.png)
+![Sorting random u16/i16](https://i.imgur.com/ocWalyT.png)
 
 [Back to top](#benchmarks)
 
 ## Sorting u32/i32
 
-![Sorting random u32/i32](https://i.imgur.com/5Jwrhjl.png)
+![Sorting random u32/i32](https://i.imgur.com/vwJuJAo.png)
 
 [Back to top](#benchmarks)
 
 ## Sorting u64/i64
 
-![Sorting random u64/i64](https://i.imgur.com/5DSDrBG.png)
+![Sorting random u64/i64](https://i.imgur.com/KvoCqcC.png)
 
 [Back to top](#benchmarks)
 
 ## Sorting u128/i128
 
-![Sorting random u128/i128](https://i.imgur.com/wASciT1.png)
+![Sorting random u128/i128](https://i.imgur.com/0JFFaoK.png)
 
 [Back to top](#benchmarks)
 
 ## Sorting f32
 
-![Sorting random f32](https://i.imgur.com/kK7MrGG.png)
+![Sorting random f32](https://i.imgur.com/PeephGH.png)
 
 [Back to top](#benchmarks)
 
 ## Sorting f64
 
-![Sorting random f64](https://i.imgur.com/mQ9gmKL.png)
+![Sorting random f64](https://i.imgur.com/H8Gm1fi.png)
 
 [Back to top](#benchmarks)
