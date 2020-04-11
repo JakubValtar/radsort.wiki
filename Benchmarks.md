@@ -1,6 +1,6 @@
 <a name="benchmarks">Sorting random, uniformly distributed values.</a>
 
-Benchmarked with `skip-unused-digits` optimization **disabled**. Leaving `skip-unused-digits` enabled will skip bytes which are the same for all the keys, speeding up sorting proportionally.
+These results are for [`radsort::unopt::sort`](https://docs.rs/radsort/latest/radsort/unopt/index.html). Unlike `radsort::sort`, the `unopt` version sorts the slice by all bytes of the key, not only the ones which differ between the keys, so the charts below can be considered worst-case.
 
 High times per element when sorting short slices are caused by a constant overhead. The total running time does not change much for short slices, the constant overhead just gets spread between a growing number of elements in the slice.
 
