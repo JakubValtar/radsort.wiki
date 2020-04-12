@@ -2,7 +2,7 @@
 
 These results are for [`radsort::unopt::sort`](https://docs.rs/radsort/latest/radsort/unopt/index.html). Unlike [`radsort::sort`](https://docs.rs/radsort/latest/radsort/index.html), the `unopt` version sorts the slice by all bytes of the key, not only the ones which differ between the keys, so the charts below can be considered worst-case.
 
-High times per element when sorting short slices are caused by a constant overhead. The total running time does not change much for short slices, the constant overhead just gets spread between a growing number of elements in the slice.
+High times per element when sorting short slices are caused by a constant overhead per byte of the key (calculating bucket offsets and verifying that key mapping did not change during sorting). The total running time does not change much for short slices, the constant overhead just gets spread between a growing number of elements.
 
 As with all benchmarks, take these with a grain of salt and run your own to see how `radsort` behaves in your use case.
 
